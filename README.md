@@ -8,7 +8,7 @@
 
 ## 添加工具
 
-告诉 Claude Code 要收藏的工具，由 Claude Code 编辑 `tools.json` 并 push 到 GitHub。
+告诉 WorkBuddy 要收藏的工具，由它编辑 `tools.json` 并 push 到 GitHub。
 
 ## 技术
 
